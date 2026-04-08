@@ -2,6 +2,8 @@
 
 An [Agent Skills](https://agentskills.io) compatible skill for managing [iflow](https://iflow.cn) knowledge bases through AI agents.
 
+> **特别感谢**：本项目由 **iFlow 团队**（[iflow.cn](https://iflow.cn)）提供 API 平台和技术支持。iFlow 致力于打造强大的 AI Agent 生态，让知识管理和内容创作更加智能化、自动化。
+
 ## Features
 
 - **Knowledge Base Management** - Create, list, update, delete, and share notebooks
@@ -141,6 +143,13 @@ The agent generates a read-only share link.
 | `XMIND` | Mind map |
 | `PODCAST` | Audio podcast |
 | `VIDEO` | Video content |
+
+## 🙏 Acknowledgments
+
+本项目基于 [Agent Skills](https://agentskills.io) 标准构建，并使用 **iFlow** 的 API 服务。感谢 iFlow 团队打造了这样一个强大的 AI Agent 平台，让知识管理和内容生成工作流变得简单高效。
+
+- **iFlow 官网**: [https://iflow.cn](https://iflow.cn)
+- **API 密钥申请**: [iflow.cn/?open=api-key](https://iflow.cn/?open=api-key)
 
 ## License
 
